@@ -90,3 +90,30 @@ footer {
   align-items: center;
   justify-content: center;
 }
+
+
+@media (max-width: 426px) {
+  body {
+    header {
+      flex-direction: column;
+    }
+  .hero {
+    height: 100%;
+    flex-direction: column;
+  }
+
+  .heroText, .heroImg, .aboutText, .aboutImg {
+    width: 100%;
+  }
+  .about {
+    height: 100%;
+    flex-direction: column-reverse;
+    margin-block:  40px;
+  }
+  .projects {
+    height: 100%;
+    flex-direction: column;
+    gap: 20px;
+  }
+  }
+}
